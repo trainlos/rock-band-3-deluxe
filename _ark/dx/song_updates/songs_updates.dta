@@ -19366,6 +19366,9 @@
    (drum_bank
       "sfx/rb2_kit01_bank.milo"
    )
+   (name
+      "Remnants/Asylum"
+   )
    (song
       (vocal_parts 3)
    )
