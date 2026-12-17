@@ -50557,6 +50557,9 @@
    (drum_bank
       "sfx/rb2_kit01_bank.milo"
    )
+   (song
+      (vocal_parts 2)
+   )
    (extra_authoring disc_update)
 )
 (UGC_5000558
@@ -52820,6 +52823,7 @@
    (album_name
       "Leaves in the River"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5001688
    (game_origin ugc1)
@@ -52958,6 +52962,7 @@
       (vocals 175)
       (band 230)
    )
+   (extra_authoring disc_update)
 )
 (UGC_5001770
    (game_origin ugc1)
@@ -53225,6 +53230,9 @@
    )
    (drum_bank
       "sfx/rb2_kit01_bank.milo"
+   )
+   (song
+      (vocal_parts 2)
    )
    (extra_authoring disc_update)
 )
@@ -54323,6 +54331,7 @@
    (drum_bank
       "sfx/rb2_kit01_bank.milo"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5002325
    (game_origin ugc1)
@@ -55798,6 +55807,7 @@
       (vocals 0)
       (band 345)
    )
+   (extra_authoring disc_update)
 )
 (UGC_5003015
    (game_origin ugc1)
@@ -56942,6 +56952,7 @@
       (vocals 279)
       (band 243)
    )
+   (extra_authoring disc_update)
 )
 (UGC_5003421
    (game_origin ugc1)
@@ -57006,6 +57017,10 @@
    (drum_bank
       "sfx/rb2_kit01_bank.milo"
    )
+   (song
+      (vocal_parts 3)
+   )
+   (extra_authoring disc_update)
 )
 (UGC_5003454
    (game_origin ugc1)
@@ -57072,6 +57087,10 @@
    (drum_bank
       "sfx/rb2_kit01_bank.milo"
    )
+   (song
+      (vocal_parts 3)
+   )
+   (extra_authoring disc_update)
 )
 (UGC_5003484
    (game_origin ugc1)
@@ -57697,6 +57716,7 @@
       (vocals 427)
       (band 292)
    )
+   (extra_authoring disc_update)
 )
 (UGC_5003797
    (game_origin ugc1)
@@ -58133,6 +58153,7 @@
       (band 165)
    )
    (genre indierock)
+   (extra_authoring disc_update)
 )
 (UGC_5003981
    (game_origin ugc1)
@@ -58383,6 +58404,7 @@
       (vocals 279)
       (band 267)
    )
+   (extra_authoring disc_update)
 )
 (UGC_5004087
    (game_origin ugc1)
@@ -58399,6 +58421,7 @@
       (vocals 427)
       (band 345)
    )
+   (extra_authoring disc_update)
 )
 (UGC_5004092
    (game_origin ugc1)
@@ -59059,6 +59082,7 @@
       (vocals 218)
       (band 267)
    )
+   (extra_authoring disc_update)
 )
 (UGC_5004356
    (game_origin ugc1)
@@ -59410,6 +59434,7 @@
       (band 328)
    )
    (genre rock)
+   (extra_authoring disc_update)
 )
 (UGC_5004583
    (game_origin ugc1)
@@ -59722,6 +59747,7 @@
       (band 328)
    )
    (genre rock)
+   (extra_authoring disc_update)
 )
 (UGC_5004739
    (game_origin ugc1)
@@ -59771,6 +59797,7 @@
       (vocals 139)
       (band 274)
    )
+   (extra_authoring disc_update)
 )
 (UGC_5004767
    (game_origin ugc1)
@@ -60411,6 +60438,7 @@
    (drum_bank
       "sfx/rb2_kit01_bank.milo"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5004942
    (game_origin ugc1)
@@ -60560,6 +60588,7 @@
       (band 267)
    )
    (genre popdanceelectronic)
+   (extra_authoring disc_update)
 )
 (UGC_5004995
    (game_origin ugc1)
@@ -60998,6 +61027,7 @@
    (drum_bank
       "sfx/rb2_kit01_bank.milo"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5005123
    (game_origin ugc1)
@@ -61041,6 +61071,7 @@
    (drum_bank
       "sfx/rb2_kit01_bank.milo"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5005133
    (game_origin ugc1)
@@ -61373,6 +61404,7 @@
       (vocals 175)
       (band 292)
    )
+   (extra_authoring disc_update)
 )
 (UGC_5005190
    (game_origin ugc1)
@@ -61473,6 +61505,7 @@
       (vocals 30)
       (band 345)
    )
+   (extra_authoring disc_update)
 )
 (UGC_5005212
    (game_origin ugc1)
@@ -61501,6 +61534,7 @@
       (vocals 175)
       (band 292)
    )
+   (extra_authoring disc_update)
 )
 (UGC_5005214
    (game_origin ugc1)
@@ -61594,6 +61628,7 @@
       (vocals 279)
       (band 345)
    )
+   (extra_authoring disc_update)
 )
 (UGC_5005226
    (game_origin ugc1)
@@ -61630,6 +61665,7 @@
       (band 267)
    )
    (genre alternative)
+   (extra_authoring disc_update)
 )
 (UGC_5005230
    (game_origin ugc1)
@@ -61754,6 +61790,7 @@
       (vocals 60)
       (band 345)
    )
+   (extra_authoring disc_update)
 )
 (UGC_5005278
    (game_origin ugc1)
@@ -66223,6 +66260,7 @@
 )
 (stackedactors
    (game_origin rb3dlc)
+   (extra_authoring disc_update)
    (loading_phrase
       "Dave Grohl says that \qStacked Actors\q is a response to living in Hollywood for a year and a half, and how much he hated it, and had fun hating it."
    )
@@ -67006,6 +67044,7 @@
    (author
       "RockGamer"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5005751
    (game_origin ugc2)
@@ -67191,6 +67230,7 @@
       "The Acro-brats"
    )
    (genre rock)
+   (extra_authoring disc_update)
 )
 (UGC_5005903
    (game_origin ugc2)
@@ -67221,6 +67261,7 @@
    (name
       "The Final Episode (Let's Change the Channel)"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5005933
    (game_origin ugc2)
@@ -67409,6 +67450,7 @@
    (author
       "RockGamer"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5006022
    (game_origin ugc2)
@@ -67523,6 +67565,7 @@
    (album_name
       "Identity on Fire"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5006099
    (game_origin ugc2)
@@ -67645,6 +67688,7 @@
    (author
       "Rhythm Authors"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5006156
    (game_origin ugc2)
@@ -67690,6 +67734,7 @@
    (author
       "RockGamer"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5006193
    (game_origin ugc2)
@@ -67702,6 +67747,7 @@
    (author
       "RockGamer"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5006195
    (game_origin ugc2)
@@ -67714,12 +67760,14 @@
    (author
       "RockGamer"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5006199
    (game_origin ugc2)
    (author
       "RockGamer"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5006200
    (game_origin ugc2)
@@ -67805,6 +67853,7 @@
    (author
       "RockGamer"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5006232
    (game_origin ugc2)
@@ -67896,6 +67945,7 @@
    (album_name
       "What Separates Me from You"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5006318
    (game_origin ugc2)
@@ -67911,6 +67961,7 @@
    (name
       "What's Left of Me"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5006327
    (game_origin ugc2)
@@ -68327,6 +68378,7 @@
    (author
       "Rhythm Authors"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5006623
    (game_origin ugc2)
@@ -68534,6 +68586,7 @@
       (band 243)
    )
    (genre alternative)
+   (extra_authoring disc_update)
 )
 (UGC_5006724
    (game_origin ugc2)
@@ -69032,6 +69085,7 @@
    (author
       "RockGamer"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5007126
    (game_origin ugc2)
@@ -69047,6 +69101,7 @@
    (name
       "Stand for Something"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5007132
    (game_origin ugc2)
@@ -69176,6 +69231,7 @@
       "Magnet"
    )
    (genre popdanceelectronic)
+   (extra_authoring disc_update)
 )
 (UGC_5007278
    (game_origin ugc2)
@@ -69484,6 +69540,7 @@
    (name
       "A Prophecy"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5007487
    (game_origin ugc2)
@@ -69663,6 +69720,7 @@
    (author
       "OffbeatEntertainment"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5007619
    (game_origin ugc2)
@@ -70067,6 +70125,7 @@
    (author
       "Rhythm Authors"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5008016
    (game_origin ugc2)
@@ -70127,6 +70186,7 @@
    (author
       "Rhythm Authors"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5008080
    (game_origin ugc2)
@@ -70203,6 +70263,7 @@
    (author
       "Rhythm Authors"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5008137
    (game_origin ugc2)
@@ -70264,6 +70325,7 @@
    (author
       "RockGamer"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5008194
    (game_origin ugc2)
@@ -70282,6 +70344,7 @@
    (author
       "RockGamer"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5008211
    (game_origin ugc2)
@@ -70749,6 +70812,7 @@
    (name
       "Hook, Line, and Sinner"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5008502
    (game_origin ugc2)
@@ -71385,6 +71449,7 @@
    (author
       "RockGamer"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5008894
    (game_origin ugc2)
@@ -72171,6 +72236,7 @@
    (author
       "RockGamer"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5009525
    (game_origin ugc2)
@@ -72505,6 +72571,7 @@
    (author
       "Rhythm Authors"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5009862
    (game_origin ugc2)
@@ -72584,6 +72651,7 @@
    (author
       "Rhythm Authors"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5009926
    (game_origin ugc2)
@@ -72626,6 +72694,7 @@
    (author
       "Rhythm Authors"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5009959
    (game_origin ugc2)
@@ -72988,6 +73057,7 @@
    (author
       "Rhythm Authors"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5010274
    (game_origin ugc2)
@@ -73308,6 +73378,7 @@
       "Rhythm Authors"
    )
    (genre punk)
+   (extra_authoring disc_update)
 )
 (UGC_5010564
    (game_origin ugc2)
@@ -73619,6 +73690,7 @@
    (author
       "Rhythm Authors"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5010850
    (game_origin ugc2)
@@ -74246,6 +74318,7 @@
    (author
       "wesjett08"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5011518
    (game_origin ugc2)
@@ -74424,6 +74497,7 @@
    (author
       "FairwoodStudios"
    )
+   (extra_authoring disc_update)
 )
 (UGC_5011646
    (game_origin ugc2)
@@ -75289,6 +75363,9 @@
    (drum_bank
       "sfx/gdrb_kit_bank.milo"
    )
+   (author
+      "Harmonix, Rhythm Authors"
+   )
 )
 (heatwaves
    (vocal_tonic_note 11)
@@ -75570,6 +75647,9 @@
 (stillbreathing
    (drum_bank
       "sfx/gdrb_kit_bank.milo"
+   )
+   (author
+      "Harmonix, Rhythm Authors"
    )
 )
 (whatyouknow
@@ -78341,6 +78421,9 @@
    (album_name
       "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?"
    )
+   (author
+      "Harmonix, Rhythm Authors"
+   )
 )
 (bloodyvalentine
    (artist
@@ -78359,6 +78442,14 @@
    )
    (loading_phrase
       "This club-ready single blends together four of Elton John's much-loved tracks for a song about a relationship that's gone icy."
+   )
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(distance
+   (artist
+      "Mammoth"
    )
    (author
       "Harmonix, Rhythm Authors"
@@ -78383,9 +78474,23 @@
    (artist
       "Panic! at the Disco"
    )
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(igottafeeling
+   (artist
+      "Black Eyed Peas"
+   )
+   (author
+      "Harmonix, Rhythm Authors"
+   )
 )
 (inagaddadavida
    (genre psychadelic)
+   (author
+      "Harmonix, Rhythm Authors"
+   )
 )
 (ithinkimokay
    (name
@@ -78393,6 +78498,9 @@
    )
    (artist
       "mgk"
+   )
+   (author
+      "Harmonix, Rhythm Authors"
    )
 )
 (myexsbuild
@@ -78402,16 +78510,28 @@
    (artist
       "mgk"
    )
+   (author
+      "Harmonix, Rhythm Authors"
+   )
 )
 (ourlovewillstillbethere
    (genre rock)
+   (author
+      "Harmonix, Rhythm Authors"
+   )
 )
 (picturesofmatchstickmen
    (genre psychadelic)
+   (author
+      "Harmonix, Rhythm Authors"
+   )
 )
 (rescueme2
    (artist
       "Thirty Seconds to Mars"
+   )
+   (author
+      "Harmonix, Rhythm Authors"
    )
 )
 (stranglehold
@@ -78462,6 +78582,9 @@
 )
 (wearefamily
    (genre disco)
+   (author
+      "Harmonix, Rhythm Authors"
+   )
 )
 (highhopesfnf
    (artist
@@ -78791,9 +78914,6 @@
    (author
       "Harmonix, Rhythm Authors"
    )
-)
-(burnitdown_rbn
-   (extra_authoring disc_update)
 )
 (complicated
    (extra_authoring disc_update)
@@ -79185,9 +79305,6 @@
    (author
       "Harmonix, Rhythm Authors"
    )
-)
-(higher_rbn
-   (extra_authoring disc_update)
 )
 (holdtheline
    (extra_authoring disc_update)
@@ -80542,9 +80659,6 @@
       "Harmonix, Rhythm Authors"
    )
 )
-(tasteslikekevinbacon_rbn
-   (extra_authoring disc_update)
-)
 (testify_srv
    (extra_authoring disc_update)
    (song_id 1005445)
@@ -80594,6 +80708,9 @@
    (version 30)
    (keys_author
       "BowlsforRick"
+   )
+   (author
+      "Harmonix, Rhythm Authors"
    )
 )
 (thefixer
@@ -80890,9 +81007,6 @@
    (author
       "Harmonix"
    )
-)
-(UGC_5002223
-   (extra_authoring disc_update)
 )
 (unthoughtknown
    (extra_authoring disc_update)
@@ -81597,6 +81711,9 @@
    (loading_phrase
       "'Dancing with Myself' was originally released by Billy Idol's band Generation X. The version in GH5 is the more radio-friendly solo effort, but this version is the original."
    )
+   (author
+      "Harmonix, Rhythm Authors"
+   )
 )
 (dangerzone
    (loading_phrase
@@ -81682,6 +81799,9 @@
    (loading_phrase
       "A version of \qLust for Life\q with altered lyrics was performed by Bruce Willis on the soundtrack for \qRugrats Go Wild\q, in which Iggy himself voices a newborn baby."
    )
+   (author
+      "Harmonix, Rhythm Authors"
+   )
 )
 (myhappyending
    (loading_phrase
@@ -81694,6 +81814,9 @@
 (onebigholiday
    (loading_phrase
       "The video for \qOne Big Holiday\q is done in the style of wayang kulit, Indonesian shadow puppetry. My Morning Jacket is also known to incorporate puppetry into their stage shows."
+   )
+   (author
+      "Harmonix, Rhythm Authors"
    )
 )
 (rockthistown
@@ -81716,6 +81839,9 @@
    (loading_phrase
       "This was Coldplay's first hit. It was included on Parachutes after it became a hit as a single."
    )
+   (author
+      "Harmonix, Rhythm Authors"
+   )
 )
 (sk8erboi
    (loading_phrase
@@ -81737,13 +81863,13 @@
    (loading_phrase
       "'Thank You' was famously sampled by Eminem for his song 'Stan', which was adopted by the Internet as a term for an obsessive fan."
    )
+   (author
+      "Harmonix, Rhythm Authors"
+   )
 )
 (throughthefireandflamesrb4
    (loading_phrase
       "Good Luck"
-   )
-   (author
-      "Harmonix, Rhythm Authors"
    )
 )
 (unchained
@@ -82070,6 +82196,11 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(cedarwoodroad
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (coldclearlight
    (author
       "Harmonix, Rhythm Authors"
@@ -82230,6 +82361,21 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(10000hours
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(100baddays
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(21her
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (24kmagic
    (author
       "Harmonix, Rhythm Authors"
@@ -82240,7 +82386,27 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(abcdefu
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (absolutely
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(aclockworkexpectation
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(addicted
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(addisonrae
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82250,7 +82416,42 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(adoreyou2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (africa2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(aintnoking
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(alittlebitbetter
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(alittlebitoff
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(alittlewild
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(alive2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(alivewiththeglory
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82260,7 +82461,42 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(allforyou
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(alligator
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(allireallywannado
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(allmyfavoritesongs2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (allthatshewants
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(alltheragebackhome
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(allthesethingsthativedone
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(allthewaystay
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82275,7 +82511,57 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(andsoitwent
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(angelsanddemons
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(animals2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (anthempart2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(antisocialist
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(anythingwasbetter
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(aok
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(applause
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(askyfullofstars
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(astronautourlastnight
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(attention
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82300,6 +82586,16 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(backtobetter
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(backtome
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (backwoodsco
    (author
       "Harmonix, Rhythm Authors"
@@ -82315,12 +82611,27 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(baddecisions
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(badidea
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (badthings
    (author
       "Harmonix, Rhythm Authors"
    )
 )
 (bakerstreet
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(bathcounty
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82345,12 +82656,27 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(bettertogether
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (bigrig
    (author
       "Harmonix, Rhythm Authors"
    )
 )
 (bitch
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(bizarrelovetriangle
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(blackearth
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82365,7 +82691,47 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(blameitonmyyouth
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (blindinglights
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(blindleadingtheblind
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(blisterinthesun
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(bloodforthebloodgod
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(bloodhands
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(blownaway
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(bluemonday2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(blueonblack
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82380,7 +82746,62 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(bodylikethat
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(bodytalks
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(bonnie
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(boredtodeath
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(bornagaintomorrow
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(bornintheheat
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(boyfriend
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(brandyyoureafinegirl
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(brassic
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (breakfastattiffanys
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(breakinup
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(brickhouse
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82395,7 +82816,47 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(broken3
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (brutal
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(burn2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(burninitdown
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(burymetonight
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(california
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(californiadreamin
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(callmecrazy
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(cannedheat
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82425,7 +82886,22 @@
       "Harmonix, Rhythm Authors"
    )
 )
-(champangesupernova
+(chaiselongue
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(champagnesupernova
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(champion
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(championoftheworld
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82435,7 +82911,37 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(change
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(cheapthrills
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(cheerleader
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (chelseadagger
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(chickenfried
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(churchbells
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(circles
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82445,7 +82951,27 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(circles3
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (cirice
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(cityofangels
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(cityofthedead
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(classlessact
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82460,12 +82986,47 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(colors
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (comeandgetyourlove
    (author
       "Harmonix, Rhythm Authors"
    )
 )
+(comeandgo
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (comeoneileen2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(comforteagle
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(connection
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(cosmicthrill
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(cradles
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(crashintome
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82480,7 +83041,17 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(crush
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (cryin
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(cumbersome
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82490,7 +83061,17 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(dangerous
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (deadinside
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(deadmemories
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82500,7 +83081,22 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(deathbyrockandroll
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(deletemyself2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (desire
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(devilonmyshoulder
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82510,7 +83106,32 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(devilsradio
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(dialtone
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(die4u
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(dieouthere
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (differentcolors
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(dirtroadanthem
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82520,7 +83141,22 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(donotdisturb
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(dontfencemein
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (dontlethergo
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(dontstartnow
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82535,7 +83171,22 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(down3
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (downinahole
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(downtothedevil
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(doyourworst
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82545,7 +83196,27 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(dreaming
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(dreams2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(dreams3
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (drown
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(drunk
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82575,6 +83246,11 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(endoftheworld
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (enjoythesilence
    (author
       "Harmonix, Rhythm Authors"
@@ -82590,7 +83266,22 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(euphoria
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (everybodytalks
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(everymorning
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(everythingyouwant
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82610,12 +83301,32 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(fallapart
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(falling2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (famouslastwords
    (author
       "Harmonix, Rhythm Authors"
    )
 )
 (faraway
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(fartoonear
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(fatalillusion
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82630,7 +83341,42 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(feelitstill
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (fightforyourright
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(figureitout
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(first
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(flagpolesitta
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(flavoroftheweak
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(float
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(followmedown
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82650,12 +83396,57 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(freaks
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(futureblind
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(gepetto
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(girlscoutcookies
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (girlsjustwanttohavefun
    (author
       "Harmonix, Rhythm Authors"
    )
 )
+(girlslikeyou
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(girlsmakemewannadie
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (givenup
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(giveyourselfatry
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(glasshouse
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(gloria
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82670,7 +83461,27 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(goinghometoaparty
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(golden
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(goldontheceiling
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (good4u
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(good4uradio
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82685,12 +83496,42 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(goodthingsfallapart
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (googoomuck
    (author
       "Harmonix, Rhythm Authors"
    )
 )
+(gotyoursix
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(graffiti
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(grandcanyon
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(greatestofalltime
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (grooveisintheheart
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(handclap
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82705,7 +83546,42 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(happysong
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(harmonyhall
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (hatemyself
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(hazyshadeofwinter
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(headsweat
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(heartbeatsong
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(heartbreaker2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(heatabove
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82720,12 +83596,32 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(heavenknows
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (heirapparent
    (author
       "Harmonix, Rhythm Authors"
    )
 )
+(helpimalive
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (hemorrhage
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(hereandnow
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(herestothenight
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82740,7 +83636,37 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(highermendes
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (highroad
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(highsociety
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(historyofviolence
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(holdinmeback
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(holdmyhand
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(holdon
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82750,7 +83676,17 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(homesick
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (honeyimgood
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(hook
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82760,7 +83696,42 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(hotelkey
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(houseparty
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (hungerstrike
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(hurricane
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(hurt
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(hymnfortheweekend
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(iaintworried
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(icantwait
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82770,12 +83741,37 @@
       "Harmonix, Rhythm Authors"
    )
 )
-(igottafeeling
+(idontwanttobe
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(idwbs
    (author
       "Harmonix, Rhythm Authors"
    )
 )
 (ihearthedead
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(ihope
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(ijustwannashine
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(ilikeyou
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(ily
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82795,12 +83791,37 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(insideout2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(ireallylikeyou
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(iris2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (irresistible
    (author
       "Harmonix, Rhythm Authors"
    )
 )
+(isshereallygoingoutwithhim
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (ithinkwerealonenow
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(itsalright
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82815,7 +83836,32 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(iwannadancewithsomebody2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(iwantyou
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(iwillwait
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(iwontgiveitup
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (johnnybgoode
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(jolene
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82826,6 +83872,11 @@
    )
 )
 (justpretend
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(kamikaze
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82845,7 +83896,17 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(kidsofsummer
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (killingisjustameans
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(killingmeslowly
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82865,12 +83926,92 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(learningtofly
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(leavethenighton
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(les
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(letgo
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(lethercry
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(letmebenormal
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(letmefallapart
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(letmeout
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(letmyloveopenthedoor
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(letsjustdance
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(letthebadtimesroll
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(levelofconcern
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(lifestylesoftherich
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(lifewaseasier
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (lightemup
    (author
       "Harmonix, Rhythm Authors"
    )
 )
+(lightmylove
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (likeastone
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(likenosurprise
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82890,12 +84031,72 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(lockedandloaded
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (lockedoutofheaven
    (author
       "Harmonix, Rhythm Authors"
    )
 )
+(longcoolwoman
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(longshot
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(loseit
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(lovebrandnew
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(lovedyoualittle
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(lovefromtheotherside
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(loveisnotaweapon
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(loveitwhenyouhateme
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(lovespell
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (lovestinks
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(lovethathurts
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(loveumadly
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82915,7 +84116,22 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(makeshiftvehicles
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(makingafire
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (manifeellikeawoman
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(mantra
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82925,7 +84141,47 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(masquerader
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(mastersofmorbidity
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(matilda
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(medicine
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(memory
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (mercyme
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(mightberight
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(milesandmiles
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(mindreader
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82935,7 +84191,27 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(missedconnection
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(missingpiece
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (monalisa
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(monsters
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(montero
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82945,7 +84221,22 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(mothermother
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (mountainsound
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(mouthshut
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(moveover
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82955,7 +84246,47 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(musicisworthlivingfor
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(mydemons
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(myfriendsoveryou
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (myowneyes
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(mywave
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(mywaysoon
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(nativetongue
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(natural
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(neverenough
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82970,6 +84301,11 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(ninetynine
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (noapologies
    (author
       "Harmonix, Rhythm Authors"
@@ -82980,7 +84316,82 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(novocaine
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(nowheregeneration
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(numb3
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(odetomyfamily
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(oh
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(oldestdaughter
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (oldtownroad
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(ole
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(one
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(onekindofsolomon
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(onemanband
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(onemorenight
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(onlylovecansavemenow
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(onmymind
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(openwater
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(orphans
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -82990,7 +84401,37 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(overmyhead
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(packofsmokes
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(panic2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(panicattack2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (paradise
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(paralyzed
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(paranoia
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83005,12 +84446,37 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(pathkeeper
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(peacethatstartsawar
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (peg
    (author
       "Harmonix, Rhythm Authors"
    )
 )
 (peoplearepeople
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(physical
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(picturesofgirls
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(poisonpill
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83025,12 +84491,42 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(postpone
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(prettymouth
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(pride
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (prisoner
    (author
       "Harmonix, Rhythm Authors"
    )
 )
+(promiseeverything
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(promqueen
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (push
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(radio
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83045,7 +84541,37 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(raindown
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (ratsghost
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(readyforcombat
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(rebelheart
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(rebellion
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(rebelrebel1
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(redneck
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83055,7 +84581,42 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(reminiscing
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(renegades
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(rescued
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(resentment
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (respect
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(richgirl
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(ride2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(righthererightnow
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83065,7 +84626,22 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(riptide2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(roadtonowhere
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (rockyoulikeahurricane
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(rollercoaster
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83075,7 +84651,57 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(rolling7s
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(rolltome
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(royals
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (rude
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(run_foo
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(runaround
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(runaway2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(runforcover
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(runningwiththewild
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(runwithyou
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(sacrifice
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83085,7 +84711,32 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(salvation
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(saveahorse
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (savetonight
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(saveyourself
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(sawlightning
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(season5
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83100,7 +84751,27 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(selfdestructor
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(sellout
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(sendmeonmyway
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (september
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(settling
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83110,12 +84781,72 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(sexxlaws
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(shakemeup
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(shame
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(shame2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(shapeofyou
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(shapeshifter
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (she_lf
    (author
       "Harmonix, Rhythm Authors"
    )
 )
+(shedrivesmecrazy
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(shelookssoperfect
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(shesalliwannabe
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(shesgotsorcery
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(shimmer
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (shotinthedark
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(shout2
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83130,7 +84861,42 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(shy
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(sickness
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(simmer
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(simplify
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (sing_ed
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(sixfeetunder
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(sixteen2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(slide
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83140,12 +84906,52 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(smile
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (soakupthesun
    (author
       "Harmonix, Rhythm Authors"
    )
 )
+(soberup
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(some1else
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(somekindof
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(somenights
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(someonetoyou
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (somethingjustlikethis
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(sometimes
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(song3
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83160,6 +84966,16 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(sos
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(speedfighter
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (starboy
    (author
       "Harmonix, Rhythm Authors"
@@ -83170,12 +84986,47 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(starships
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(stayhigh
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(stayimissedyou
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(stealmysunshine
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (stellar
    (author
       "Harmonix, Rhythm Authors"
    )
 )
+(steviesees
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(stilltheone
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (stitches
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(stolendance
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83191,6 +85042,21 @@
    )
 )
 (stressedout
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(stupidgirl
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(sucker
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(sugarhoneyiceandtea
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83215,12 +85081,42 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(superfreakygirl
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (superman2
    (author
       "Harmonix, Rhythm Authors"
    )
 )
+(superposition
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(survive
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (sweaterweather
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(tailspin
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(takeitoff
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(takemeaway
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83235,12 +85131,57 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(takemybreathaway
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(takeonme2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(takewhatyouwant
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (tasteofregret
    (author
       "Harmonix, Rhythm Authors"
    )
 )
+(thankgodforgirls
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (thatdontimpressmemuch
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(thatsmykindofnight
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(thebadtouch
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(thebest
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(thebirdandtheworm
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(thecall
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83255,7 +85196,17 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(theedgeofglory
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (theendofthegame
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(thefall
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83265,7 +85216,22 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(thefuneral
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (thegangsallhere
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(thegreatest
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(theheartfromyourhate
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83275,12 +85241,42 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(thehills2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (theliarsclub
    (author
       "Harmonix, Rhythm Authors"
    )
 )
+(themephistopheles
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(themiracle
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(themotherweshare
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(thepallbearerwalksalone
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (thereflex
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(thereforeiam
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83300,7 +85296,32 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(thetitletrack
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (thevengefulone
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(thewayyouusedtodo
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(thewind
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(thinkingemoji
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(thiscitymadeus
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83325,6 +85346,11 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(throughthenoise
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (thunder2
    (author
       "Harmonix, Rhythm Authors"
@@ -83340,6 +85366,11 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(timeforcrime
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (timetosaygoodbye
    (author
       "Harmonix, Rhythm Authors"
@@ -83351,6 +85382,11 @@
    )
 )
 (tomyromeo
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(tonight
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83375,7 +85411,22 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(treasure
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (treatyoubetter
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(trouble
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(trueconfessions
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83385,7 +85436,37 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(twilightofthethundergod
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(twoshots
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(ultraviolet
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(umathurman
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (uncomfortable
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(unheavenlycreatures
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(unsainted
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83400,7 +85481,17 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(unwritten
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (uptowngirl
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(usedtolike
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83410,12 +85501,52 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(vanhorn
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(vertigo
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(vinyl
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(visitor
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (voicesinmyhead
    (author
       "Harmonix, Rhythm Authors"
    )
 )
+(wakemeup2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (wakingupinvegas
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(wanttowantme
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(warrior
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(wars
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83430,12 +85561,82 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(wearebetween
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(welcomehome2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(welcomehome3
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(welcometomylife
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(whataboutlove
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(whatdoyoumean
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (whatifiwasnothing
    (author
       "Harmonix, Rhythm Authors"
    )
 )
 (whatilikeaboutyou
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(whatmakesyoubeautiful
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(whatthehell
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(whatyouneed
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(whenamigonnaloseyou
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(whenimgone2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(whenlegendsrise
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(whenthecurtainfalls
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(whentheseasonschange
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83450,7 +85651,52 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(whereismymind
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(wheretheheartis
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(wherethestreetshavenoname
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(whereveryouwillgo
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(whitetrashmillionaire
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(whodoyoulove
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(whosyourlover
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (wickedgarden
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(wildchild
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(wildthing
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83460,12 +85706,42 @@
       "Harmonix, Rhythm Authors"
    )
 )
+(worstday
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (wouldyoustillbethere
    (author
       "Harmonix, Rhythm Authors"
    )
 )
+(wreckingmachine
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
 (wrongsideofheaven
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(youandme
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(youmakemydreams
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(youngblood
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(youngblood2
    (author
       "Harmonix, Rhythm Authors"
    )
@@ -83551,6 +85827,81 @@
    )
 )
 (meangirls
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(neverletemholdyaback
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(noplaceforme
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(painkiller2
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(rudeboys
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(shadow
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(sink
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(skydiver
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(somp
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(thesehands
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(trueconfessional
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(birds
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(casualparty
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(iamalive
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(lightsout
+   (author
+      "Harmonix, Rhythm Authors"
+   )
+)
+(quitter
    (author
       "Harmonix, Rhythm Authors"
    )
