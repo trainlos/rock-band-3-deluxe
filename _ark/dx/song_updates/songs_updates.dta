@@ -11336,6 +11336,9 @@
    (drum_bank
       "sfx/rb2_kit01_bank.milo"
    )
+   (album_name
+      "Yours as Fast as Mine"
+   )
    (song
       (vocal_parts 3)
       (tracks
@@ -52515,6 +52518,9 @@
    (drum_bank
       "sfx/rb2_kit01_bank.milo"
    )
+   (album_name
+      "Yours as Fast as Mine"
+   )
    (extra_authoring disc_update)
 )
 (UGC_5001579
@@ -54122,6 +54128,9 @@
    )
    (drum_bank
       "sfx/rb2_kit01_bank.milo"
+   )
+   (album_name
+      "Yours as Fast as Mine"
    )
    (extra_authoring disc_update)
 )

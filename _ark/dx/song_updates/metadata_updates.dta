@@ -393,6 +393,7 @@
 
 ; Rock Band 2 changes
 (aceofspades (name "Ace of Spades") (year_recorded 2008) (album_name "Motörhead Rock Band Re-Records"))
+(ajaggedgorgeouswinter (album_name "Yours as Fast as Mine"))
 (alabamagetaway (artist "Grateful Dead") (genre blues))
 (alexchilton (genre punk) (album_name "Pleased to Meet Me"))
 (bodhisattva (rating 1))
@@ -685,6 +686,7 @@
 (UGC_5001555 (rank (drum 178) (guitar 176) (bass 181) (vocals 279) (band 243)))
 (UGC_5001570 (artist "The James Rocket"))
 (UGC_5001575 (album_name "Yours as Fast as Mine"))
+(UGC_5001577 (album_name "Yours as Fast as Mine"))
 (UGC_5001579 (album_name "Strange Cousins from the West") (rank (drum 242) (guitar 139) (bass 135) (vocals 279) (band 215)))
 (UGC_5001588 (rank (drum 448) (guitar 409) (bass 436) (vocals 279) (band 345)))
 (UGC_5001591 (rank (drum 178) (guitar 176) (bass 181) (vocals 218) (band 215)))
@@ -734,6 +736,7 @@
 (UGC_5002218 (rank (drum 242) (guitar 333) (bass 293) (vocals 1) (band 267)))
 (UGC_5002229 (name "Unfurling a Darkened Gospel") (artist "Job for a Cowboy"))
 (UGC_5002233 (rank (drum 448) (guitar 409) (bass 436) (vocals 1) (band 345)))
+(UGC_5002235 (album_name "Yours as Fast as Mine"))
 (UGC_5002239 (name "Last Train to Awesometown"))
 (UGC_5002285 (album_name "Back to Earth/I Have Returned"))
 (UGC_5002291 (name "Cheating, Lying, Stealing (ft. David Lang)") (artist "Bang on a Can All-Stars") (genre prog))
