@@ -54363,6 +54363,9 @@
    (drum_bank
       "sfx/rb2_kit01_bank.milo"
    )
+   (artist
+      "The Blue News"
+   )
    (extra_authoring disc_update)
 )
 (UGC_5002346
@@ -56148,6 +56151,9 @@
    )
    (drum_bank
       "sfx/rb2_kit01_bank.milo"
+   )
+   (artist
+      "The Blue News"
    )
 )
 (UGC_5003128
